@@ -1,0 +1,1 @@
+mount -o loop -t iso9660 /mnt/multiboot/nixos-graphical-25.05.810395.25e53aa156d4-x86_64-linux/nixos-graphical-25.05.810395.25e53aa156d4-x86_64-linux.iso /mnt-root/iso/
